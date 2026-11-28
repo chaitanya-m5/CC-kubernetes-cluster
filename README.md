@@ -25,10 +25,9 @@ A PDF copy of the original manual is in [`docs/`](docs/Kubernetes_Lab_on_Windows
 .
 ├── README.md
 ├── kind-config.yaml                 # 1 control-plane + 2 workers (Part 3)
-├── manifests/
-│   └── web-deployment.yaml          # optional YAML version of Step 5.1
-└── docs/
-    └── Kubernetes_Lab_on_Windows_Manual.pdf
+├── web-deployment.yaml              # # optional YAML version of Step 5.1
+│__screenshots          
+└── Kubernetes_Lab_on_Windows_Manual.pdf
 ```
 
 ## Before you begin

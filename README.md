@@ -2,10 +2,6 @@
 
 Build a three-node Kubernetes cluster on your own laptop, deploy an NGINX web app, then scale it and watch Kubernetes heal itself.
 
-| Steps | Time | System | Level |
-|---|---|---|---|
-| 6 parts, 27 steps | About 60 min | Windows 10 / 11 | Beginner |
-
 **Tools:** WSL 2 · Docker Desktop · kubectl · kind v0.33 · NGINX
 
 ```

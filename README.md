@@ -17,7 +17,6 @@ Your Windows laptop
         └── kind-worker2         (Pods)
 ```
 
-A PDF copy of the original manual is in [`docs/`](docs/Kubernetes_Lab_on_Windows_Manual.pdf).
 
 ## Repository layout
 

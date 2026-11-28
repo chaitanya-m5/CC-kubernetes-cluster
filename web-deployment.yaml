@@ -1,0 +1,20 @@
+# Optional: declarative equivalent of
+#   kubectl create deployment web --image=nginx --replicas=3
+# Apply with: kubectl apply -f manifests/web-deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: web
+  template:
+    metadata:
+      labels:
+        app: web
+    spec:
+      containers:
+        - name: nginx
+          image: nginx
